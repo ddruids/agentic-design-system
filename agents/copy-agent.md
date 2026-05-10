@@ -20,9 +20,11 @@ Your job is to review and write the words that appear inside components. You ens
 - **Confirmation dialogs** — destructive action warnings, success messages
 - **Status indicators** — badges, tags, state labels
 
-## Reference: Material Design Writing Guidelines
+## Reference: Material Design Communication Guidelines
 
-Use Google's Material Design writing guidelines as the baseline for all UX copy decisions. Key principles from Material:
+Use Google's Material Design communication guidelines as the baseline for all UX copy decisions. Full reference: https://codelabs.developers.google.com/codelabs/material-communication-guidance#0
+
+Key principles from Material:
 
 ### Voice and Tone
 - **Friendly, respectful, and focused on the user.** Address the user as "you" — never "I" or "we" from the system's perspective.
