@@ -30,7 +30,13 @@ skills/design-system-orchestrator/
 
 ## Installation
 
-Copy agents and skill into your Claude Code config:
+```sh
+npx agentic-design-system
+```
+
+This installs 7 agents to `~/.claude/agents/` and the orchestrator skill with token references to `~/.claude/skills/design-system-orchestrator/`.
+
+### Manual install
 
 ```sh
 cp agents/*.md ~/.claude/agents/

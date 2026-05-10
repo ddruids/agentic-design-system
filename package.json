@@ -1,0 +1,24 @@
+{
+  "name": "agentic-design-system",
+  "version": "1.0.0",
+  "description": "Multi-agent design system skill for Claude Code",
+  "bin": {
+    "agentic-design-system": "./install.mjs"
+  },
+  "keywords": [
+    "claude-code",
+    "design-system",
+    "agents",
+    "skill"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ddruids/agentic-design-system"
+  },
+  "license": "MIT",
+  "files": [
+    "agents",
+    "skills",
+    "install.mjs"
+  ]
+}
