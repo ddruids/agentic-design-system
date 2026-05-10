@@ -88,6 +88,7 @@ The canonical token definitions live in `references/tokens/` alongside this skil
 | `grid.md` | 16/16/8 column stretch grids with margin + gutter specs |
 | `iconography.md` | Material Symbols Rounded — sizes, variable axes, color mapping |
 | `z-index.md` | 7-layer stacking order (0–600) |
+| `opacity.md` | 5-step opacity scale (0, 0.25, 0.5, 0.75, 1) for disabled/muted states |
 
 All agents should read these files as the source of truth when making token decisions, validating compliance, or documenting token usage.
 
