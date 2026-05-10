@@ -58,7 +58,7 @@ librarian → token-agent → documentation-agent → librarian
 
 ## Token System
 
-9 token categories based on the Bungee design system:
+9 token categories, replace with yours:
 
 | Category | Details |
 |----------|---------|
