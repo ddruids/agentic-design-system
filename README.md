@@ -5,18 +5,18 @@ A multi-agent design system skill that manages documentation, tokens, consistenc
 ## Installation
 
 ```sh
-npx agentic-design-system
+npx github:ddruids/agentic-design-system
 ```
 
 Select your platform when prompted. Or pass it directly:
 
 ```sh
-npx agentic-design-system claude-code
-npx agentic-design-system cursor
-npx agentic-design-system windsurf
-npx agentic-design-system copilot
-npx agentic-design-system lovable
-npx agentic-design-system gemini
+npx github:ddruids/agentic-design-system claude-code
+npx github:ddruids/agentic-design-system cursor
+npx github:ddruids/agentic-design-system windsurf
+npx github:ddruids/agentic-design-system copilot
+npx github:ddruids/agentic-design-system lovable
+npx github:ddruids/agentic-design-system gemini
 ```
 
 ### What gets installed
