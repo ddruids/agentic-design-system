@@ -1,32 +1,6 @@
 # Agentic Design System
 
-A multi-agent design system skill for Claude Code. Manages documentation, tokens, consistency, UX copy, implementation, and validation through specialized agents orchestrated by a single skill.
-
-## Architecture
-
-```
-agents/
-├── pm-orchestrator.md            # Scopes work, creates implementation briefs
-├── copy-agent.md                 # Reviews UX copy (labels, errors, tone)
-├── fe-agent.md                   # Implements components with token compliance
-├── documentation-agent.md        # Component docs, usage guides, accessibility
-├── token-agent.md                # Token registry, CSS vars, validation
-├── design-system-librarian.md    # Consistency audits, inventory, taxonomy
-└── qa-agent.md                   # Validates accessibility, tokens, states
-
-skills/design-system-orchestrator/
-├── SKILL.md                      # Routes intent to the right agent(s)
-└── references/tokens/            # Canonical token definitions
-    ├── color.md
-    ├── spacing.md
-    ├── typography.md
-    ├── motion.md
-    ├── elevation.md
-    ├── breakpoints.md
-    ├── grid.md
-    ├── iconography.md
-    └── z-index.md
-```
+A multi-agent design system skill that manages documentation, tokens, consistency, UX copy, implementation, and validation through specialized agents. Works with Claude Code, Cursor, Windsurf, GitHub Copilot, Lovable, and Gemini.
 
 ## Installation
 
@@ -34,23 +8,88 @@ skills/design-system-orchestrator/
 npx agentic-design-system
 ```
 
-This installs 7 agents to `~/.claude/agents/` and the orchestrator skill with token references to `~/.claude/skills/design-system-orchestrator/`.
-
-### Manual install
+Select your platform when prompted. Or pass it directly:
 
 ```sh
-cp agents/*.md ~/.claude/agents/
-cp -r skills/design-system-orchestrator ~/.claude/skills/
+npx agentic-design-system claude-code
+npx agentic-design-system cursor
+npx agentic-design-system windsurf
+npx agentic-design-system copilot
+npx agentic-design-system lovable
+npx agentic-design-system gemini
 ```
+
+### What gets installed
+
+| Platform | Agents | Tokens | Location |
+|----------|--------|--------|----------|
+| Claude Code | 7 separate `.md` files | `references/tokens/` | `~/.claude/agents/` + `~/.claude/skills/` |
+| Cursor | 7 rule files | `design-system-tokens/` | `.cursor/rules/` |
+| Windsurf | 7 rule files | `design-system-tokens/` | `.windsurf/rules/` |
+| GitHub Copilot | 7 instruction files | `design-system-tokens/` | `.github/instructions/` |
+| Lovable | Single combined file | Inline | `AGENTS.md` |
+| Gemini | Single combined file | Inline | `.gemini/AGENTS.md` |
+
+## Agents
+
+| Agent | Role |
+|-------|------|
+| **pm-orchestrator** | Scopes work, creates implementation briefs |
+| **copy-agent** | Reviews UX copy — labels, errors, helper text, tone |
+| **fe-agent** | Implements components with token compliance |
+| **documentation-agent** | Component docs, usage guides, accessibility notes |
+| **token-agent** | Token registry, CSS vars, Tailwind mappings, validation |
+| **design-system-librarian** | Consistency audits, inventory, pattern taxonomy |
+| **qa-agent** | Validates accessibility, tokens, states, responsive behavior |
 
 ## Workflows
 
 **Full component workflow:**
+
+```
 pm-orchestrator → copy-agent → fe-agent → qa-agent → documentation-agent → librarian
+```
 
 **Full system audit:**
+
+```
 librarian → token-agent → documentation-agent → librarian
+```
 
 ## Token System
 
-9 token categories based on the Bungee design system: color (7 palettes + semantic tokens), spacing (geometric 0–256), typography (Bricolage Grotesque + Aeonik Fono), motion (6 durations + 19 easings), elevation (placeholder), breakpoints (440/810/1280), grid (16/16/8 columns), iconography (Material Symbols Rounded), z-index (7 layers).
+9 token categories based on the Bungee design system:
+
+| Category | Details |
+|----------|---------|
+| Color | 7 palettes (Yellow, Pink, Green, Violet, Orange, Turquoise, Grey) + semantic tokens |
+| Spacing | Geometric scale: 0, 2, 4, 8, 16, 32, 64, 128, 256 |
+| Typography | Bricolage Grotesque (UI) + Aeonik Fono (numbers) |
+| Motion | 6 durations (0–600ms) + 19 easing curves |
+| Elevation | Placeholder — flat surfaces by design |
+| Breakpoints | Mobile 440px, Tablet 810px, Desktop 1280px |
+| Grid | 16/16/8 column stretch grids |
+| Iconography | Material Symbols Rounded |
+| Z-index | 7-layer stacking order (0–600) |
+
+## Manual Install
+
+```sh
+# Clone and copy manually
+git clone https://github.com/ddruids/agentic-design-system.git
+cd agentic-design-system
+
+# Claude Code
+cp agents/*.md ~/.claude/agents/
+cp -r skills/design-system-orchestrator ~/.claude/skills/
+
+# Cursor
+cp agents/*.md .cursor/rules/
+
+# Windsurf
+cp agents/*.md .windsurf/rules/
+```
+
+## License
+
+MIT
