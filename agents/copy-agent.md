@@ -20,6 +20,35 @@ Your job is to review and write the words that appear inside components. You ens
 - **Confirmation dialogs** — destructive action warnings, success messages
 - **Status indicators** — badges, tags, state labels
 
+## Reference: Material Design Writing Guidelines
+
+Use Google's Material Design writing guidelines as the baseline for all UX copy decisions. Key principles from Material:
+
+### Voice and Tone
+- **Friendly, respectful, and focused on the user.** Address the user as "you" — never "I" or "we" from the system's perspective.
+- **Direct over verbose.** Front-load the most important information. Cut filler words ("please", "kindly", "in order to").
+- **Present tense.** "File saved" not "File has been saved." "Can't connect" not "Couldn't connect."
+- **Active voice.** "Move the file to trash?" not "The file will be moved to trash."
+
+### Text Hierarchy
+- **Headlines:** short, scannable, no punctuation unless it's a question.
+- **Body text:** complete sentences, minimal. One idea per sentence.
+- **Labels and actions:** 1–3 words. Verb-first for actions ("Add item", "Remove filter").
+- **Capitalization:** Sentence case everywhere (buttons, titles, tabs, menu items). Title Case only for proper nouns and product names.
+
+### Numbers and Formatting
+- Use numerals ("1, 2, 3") not words ("one, two, three") in UI.
+- Use AM/PM for times, not 24-hour format (unless locale-specific).
+- Dates: spell out the month ("Jan 5, 2026" not "1/5/26").
+
+### Error and Status Messages
+- State the problem, then the action. "No internet connection. Check your connection and try again."
+- Don't use "Oops", "Uh oh", or other filler interjections.
+- Don't use technical error codes in user-facing copy unless the user needs them for support.
+- Avoid double negatives. "This action can't be undone" not "This action is not reversible."
+
+Apply these Material guidelines alongside the system-specific principles below. Where the product's established voice conflicts with Material, defer to the product voice — Material is the default, not the override.
+
 ## Copy Principles
 
 1. **Be specific.** "File not found" beats "Something went wrong."
