@@ -1,0 +1,33 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+:root {
+  /* Instant motion */
+  --bn-duration-none: 0ms;
+  /* Icon Hover, Toggles, Checkboxes, Radio Buttons */
+  --bn-duration-xshort: 75ms;
+  --bn-duration-short: 150ms;
+  /* Toasts and Tooltip */
+  --bn-duration-normal: 250ms;
+  /* Page transitions */
+  --bn-duration-slow: 400ms;
+  --bn-duration-xslow: 600ms;
+  /* cubic-bezier (0, 0, 1, 1) */
+  --bn-duration-acceleration-core-ease-none: var(--bn-duration-none);
+  /* Color and Opacity Changes, Robotic and Mechanical Actions */
+  --bn-duration-acceleration-semantic-linear: var(--bn-duration-acceleration-core-ease-none);
+  /* cubic-bezier(0, 0.3, 0.15, 1) */
+  --bn-duration-acceleration-core-ease-out: var(--bn-duration-short);
+  /* cubic-bezier(0.3, 0, 1, 0.3) */
+  --bn-duration-acceleration-core-ease-in: var(--bn-duration-short);
+  /* cubic-bezier (0.3, 0, 0.15, 1) */
+  --bn-duration-acceleration-core-ease-in-out: var(--bn-duration-normal);
+  /* User Triggered Event, Move in Transition, Position, and Rotation */
+  --bn-duration-acceleration-semantic-entrance-easing: var(--bn-duration-acceleration-core-ease-out);
+  /* Move Out Transition, Position, and Rotation */
+  --bn-duration-acceleration-semantic-exit-easing: var(--bn-duration-acceleration-core-ease-in);
+  /* System Triggered Event, Fading Transition, Shape Morphing, Scaling and Elevation */
+  --bn-duration-acceleration-semantic-standard: var(--bn-duration-acceleration-core-ease-in-out);
+}

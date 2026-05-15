@@ -1,0 +1,19 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+:root {
+  /* 1136 and up
+Column: 16, Gutter: 32, Margin: 64 */
+  --bn-dimension-grid-layout-breakpoints-desktop: 100%;
+  /* 600 to 1135
+Column: 16, Gutter: 32, Margin: 32 */
+  --bn-dimension-grid-layout-breakpoints-tablet: 100%;
+  /* 320 to 599
+Column: 8, Gutter: 16, Margin: 16 */
+  --bn-dimension-grid-layout-breakpoints-mobile: 100%;
+  /* Below 320
+Column: 8, Gutter: 16, Margin: 8 */
+  --bn-dimension-grid-layout-breakpoints-nested-cards: 100%;
+}

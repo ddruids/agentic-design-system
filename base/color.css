@@ -1,0 +1,120 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+:root {
+  --bn-color-yellow-50: #fff6e7;
+  --bn-color-yellow-100: #fff6e7;
+  --bn-color-yellow-200: #ffd492;
+  --bn-color-yellow-300: #ffc061;
+  /* Primary Color for Bungee */
+  --bn-color-yellow-400: #fdb850;
+  --bn-color-yellow-500: #ffa113;
+  --bn-color-yellow-600: #e89311;
+  --bn-color-yellow-700: #b5720d;
+  --bn-color-yellow-800: #8c590a;
+  --bn-color-yellow-900: #262420;
+  --bn-color-pink-50: #fff2f6;
+  --bn-color-pink-100: #ffd6e4;
+  --bn-color-pink-200: #ffc2d7;
+  --bn-color-pink-300: #ffa7c5;
+  --bn-color-pink-400: #ff95ba;
+  --bn-color-pink-500: #ff7ba9;
+  --bn-color-pink-600: #e8709a;
+  --bn-color-pink-700: #b55778;
+  --bn-color-pink-800: #8c445d;
+  --bn-color-pink-900: #6b3447;
+  --bn-color-green-50: #e6faef;
+  --bn-color-green-100: #b0efce;
+  --bn-color-green-200: #8ae8b6;
+  --bn-color-green-300: #54dd94;
+  --bn-color-green-400: #33d680;
+  --bn-color-green-500: #00cc60;
+  --bn-color-green-600: #00ba57;
+  --bn-color-green-700: #009144;
+  --bn-color-green-800: #007035;
+  --bn-color-green-900: #005628;
+  --bn-color-violet-50: #f6f4ff;
+  --bn-color-violet-100: #e3deff;
+  --bn-color-violet-200: #d5cdff;
+  --bn-color-violet-300: #c3b7ff;
+  --bn-color-violet-400: #ae9ff9;
+  --bn-color-violet-500: #a593ff;
+  --bn-color-violet-600: #9686e8;
+  --bn-color-violet-700: #7568b5;
+  --bn-color-violet-800: #5b518c;
+  --bn-color-violet-900: #1d1d26;
+  --bn-color-orange-50: #fff0ea;
+  --bn-color-orange-100: #ffd0bf;
+  --bn-color-orange-200: #ffb9a0;
+  --bn-color-orange-300: #ff9875;
+  --bn-color-orange-400: #ff855a;
+  --bn-color-orange-500: #ff6631;
+  --bn-color-orange-600: #e85d2d;
+  --bn-color-orange-700: #b54823;
+  --bn-color-orange-800: #8c381b;
+  --bn-color-orange-900: #6b2b15;
+  --bn-color-grey-50: #f9fafb;
+  --bn-color-grey-100: #e8e9ea;
+  --bn-color-grey-200: #bebfc0;
+  --bn-color-grey-300: #747677;
+  --bn-color-grey-400: #4d4f52;
+  --bn-color-grey-500: #373a3e;
+  --bn-color-grey-600: #26282b;
+  --bn-color-grey-700: #1f2023;
+  --bn-color-grey-800: #1a1c1e;
+  --bn-color-grey-900: #161718;
+  --bn-color-turquoise-50: #f1f9f8;
+  --bn-color-turquoise-100: #b3efed;
+  --bn-color-turquoise-200: #8aeeea;
+  --bn-color-turquoise-300: #66ece7;
+  --bn-color-turquoise-400: #48e9e3;
+  --bn-color-turquoise-500: #1edcd5;
+  --bn-color-turquoise-600: #10cbc5;
+  --bn-color-600: #07a49f;
+  --bn-color-turquoise-800: #026764;
+  --bn-color-turquoise-900: #002927;
+  /* Default page background */
+  --bn-color-background: var(--bn-color-grey-800);
+  /* Background color for layers on top of $background */
+  --bn-color-layer-1: var(--bn-color-grey-900);
+  /* Background color for layers on top of $layer-01 */
+  --bn-color-layer-2: var(--bn-color-grey-700);
+  /* Background color for layers on top of $layer-02 */
+  --bn-color-layer-3: var(--bn-color-grey-600);
+  /* Primary body copy for headings and buttons */
+  --bn-color-primary-text: var(--bn-color-grey-50);
+  /* Secondary text color for body and paragraphs */
+  --bn-color-secondary-text: var(--bn-color-grey-200);
+  /* Primary button background color */
+  --bn-color-button-primary: var(--bn-color-yellow-400);
+  /* Hover color for $button-primary */
+  --bn-color-button-primary-hover: var(--bn-color-yellow-300);
+  /* Primary button text color */
+  --bn-color-button-primary-text: var(--bn-color-grey-700);
+  /* Disabled button background color */
+  --bn-color-button-disabled: var(--bn-color-grey-700);
+  /* Hover color for $button-diasabled */
+  --bn-color-button-disabled-hover: var(--bn-color-grey-600);
+  /* Disabled button text color */
+  --bn-color-button-disabled-text: var(--bn-color-secondary-text);
+  /* Primary icons color */
+  --bn-color-icon: var(--bn-color-grey-100);
+  /* Bold Border */
+  --bn-color-border-strong: var(--bn-color-grey-500);
+  /* Light Border */
+  --bn-color-border-subtle: var(--bn-color-grey-600);
+  /* Yellow Accent Highlight */
+  --bn-color-accent-1: var(--bn-color-yellow-200);
+  /* Background Color for Accent 1 */
+  --bn-color-accent-1-bg: var(--bn-color-yellow-900);
+  /* Purple Color Highlight */
+  --bn-color-accent-2: var(--bn-color-violet-400);
+  /* Background color for Accent 2 */
+  --bn-color-accent-2-bg: var(--bn-color-violet-900);
+  /* Status color for success states */
+  --bn-color-success: var(--bn-color-green-200);
+  /* Status color for failed states */
+  --bn-color-failed: var(--bn-color-orange-300);
+}
