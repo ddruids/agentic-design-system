@@ -1,0 +1,16 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+:root {
+  --bn-space-spacing-none: 0px;
+  --bn-space-spacing-xxs: 2px;
+  --bn-space-spacing-xs: 4px;
+  --bn-space-spacing-s: 8px;
+  --bn-space-spacing-m: 16px;
+  --bn-space-spacing-l: 32px;
+  --bn-space-spacing-xl: 64px;
+  --bn-space-spacing-xxl: 128px;
+  --bn-space-spacing-xxxl: 256px;
+}

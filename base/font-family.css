@@ -1,0 +1,13 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+:root {
+  /* The text styles are used for product pages where multiple containers are used and space efficiency is key. We use percentage for line heights to ensure scalability for different breakpoints. Bricolage Grotesque is the typeface for texts.
+Type system was created using the 1.200 - Minor Third Scale on Typescale.com */
+  --bn-font-family-text-style: "Bricolage Grotesque";
+  /* The number styles are used for product pages where digits/figures are shown. Aeonik Fono is the typeface for Money and Number related use cases.
+Type system was created using the 1.200 - Minor Third Scale on Typescale.com */
+  --bn-font-family-number-style: "Aeonik Fono";
+}
